@@ -16,11 +16,13 @@ Enable efficient conversion, selection, and visualization of openQA needles to s
 
 ## Documentation and references
 
-- **Hackweek Project**: [openQA Tests Tools](https://hackweek.opensuse.org/26/projects/openqa-tests-tools)
+- **Hackweek Project 2026**: [openQA Tests Tools Suite for needles improvements and ML](https://hackweek.opensuse.org/26/projects/openqa-tests-tools-suite-for-needles-improvements-and-ml)
 
 - **Repository**: [openqa-tests-tools](https://github.com/m-dati/openqa-tests-tools)
-  - **Project Description**: [PROJECT_SUMMARY](https://github.com/m-dati/openqa-tests-tools/blob/main/PROJECT_SUMMARY.md) [you are here]
-  - **Setup Guide**: [setup.sh](https://github.com/m-dati/openqa-tests-tools/blob/main/setup.sh)
+
+- **Project Description**: [PROJECT_SUMMARY](https://github.com/m-dati/openqa-tests-tools/blob/main/PROJECT_SUMMARY.md) [you are here]
+
+- **Setup Guide**: [setup.sh](https://github.com/m-dati/openqa-tests-tools/blob/main/project/setup.sh)
 
 ---
 
@@ -39,6 +41,25 @@ $ B=/path/to/images
 $ python $A/needle_yolo.py [options] $B/image.png [more images]
 $ python $A/ntag.py -t <tag regexp> -F <filename regexp>
 ```
+
+**Tests**
+
+To run the tests in `t/` folder run:
+
+```
+cd openqa-tests-tools/
+source project/venv/bin/activate
+python -m pytest -q t
+```
+
+**Additional notes**:
+
+The .py scripts mostly run in a venv, in any console shell, unless that environment is already available in the underlying operating system. However, to be able to display the needles images, a _graphical_ environment shall be available too.
+
+I initially experienced a `Wayland` display server warning (harmless but annoying).  
+I was able to suppress it, running: `QT_QPA_PLATFORM=xcb <python script>`.
+
+The scripts have been tested on an openSUSE TW Linux computer, but likely those could be tested on other systems too, where python is available.
 
 ---
 

@@ -17,6 +17,8 @@ Enable efficient conversion, selection, and visualization of openQA needles pict
 
 ### Documentation and references
 
+- **Hackweek Project**: [openQA Tests Tools Suite for needles improvements and ML](https://hackweek.opensuse.org/26/projects/openqa-tests-tools-suite-for-needles-improvements-and-ml)
+
 - **Repository**: [openqa-tests-tools](https://github.com/m-dati/openqa-tests-tools)
 
 - **Project Description**: [PROJECT_SUMMARY](https://github.com/m-dati/openqa-tests-tools/blob/main/PROJECT_SUMMARY.md)
@@ -127,3 +129,5 @@ These tools are designed to be _potentially useful additions to openQA tests man
 These tools emerged from the need to efficiently prepare openQA needle data for AI-driven image recognition. They abstract away the complexity of format conversion and needle discovery, enabling generic users to participate in needle dataset preparation, like also AI agents, that could be addressed to use such tools for deeper analysis.
 
 ---
+
+[ **Note**: this is the content of the web page above referred as: `Hackweek Project` ]
