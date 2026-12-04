@@ -16,11 +16,13 @@ Enable efficient conversion, selection, and visualization of openQA needles to s
 
 ## Documentation and references
 
-- **Hackweek Project**: [openQA Tests Tools](https://hackweek.opensuse.org/26/projects/openqa-tests-tools)
+- **Hackweek Project 2026**: [openQA Tests Tools Suite for needles improvements and ML](https://hackweek.opensuse.org/26/projects/openqa-tests-tools-suite-for-needles-improvements-and-ml)
 
 - **Repository**: [openqa-tests-tools](https://github.com/m-dati/openqa-tests-tools)
-  - **Project Description**: [PROJECT_SUMMARY](https://github.com/m-dati/openqa-tests-tools/blob/main/PROJECT_SUMMARY.md) [you are here]
-  - **Setup Guide**: [setup.sh](https://github.com/m-dati/openqa-tests-tools/blob/main/setup.sh)
+
+- **Project Description**: [PROJECT_SUMMARY](https://github.com/m-dati/openqa-tests-tools/blob/main/PROJECT_SUMMARY.md) [you are here]
+
+- **Setup Guide**: [setup.sh](https://github.com/m-dati/openqa-tests-tools/blob/main/project/setup.sh)
 
 ---
 
