@@ -1,0 +1,23 @@
+# YOLO dataset configuration for openQA needles POC
+# Reference: https://docs.ultralytics.com/datasets/detect/
+
+# Path to dataset root directory (adjust as needed)
+path: ../test_data/yolo/datasets
+
+# Training/Validation/Test set paths (relative to 'path')
+train: labels/train
+val: labels/val
+test: labels/test
+
+# Number of classes - adjust based on your annotation schema
+nc: 6
+
+# Class names - map class indices to meaningful names
+# These should correspond to your annotation labels
+names:
+  0: login_button
+  1: username_field
+  2: terminal_prompt
+  3: error_message
+  4: next_button
+  5: "grub-menu-agama-installer-highlighted"

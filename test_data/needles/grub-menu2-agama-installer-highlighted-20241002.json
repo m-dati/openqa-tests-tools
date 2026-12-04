@@ -1,0 +1,17 @@
+{
+  "area": [
+    {
+      "xpos": 97,
+      "ypos": 228,
+      "height": 25,
+      "width": 99,
+      "type": "match"
+    }
+  ],
+  "properties": [],
+  "tags": [
+    "grub-menu-agama-installer-highlighted",
+    "grub2-agama-installer-highlighted",
+    "grub"
+  ]
+}

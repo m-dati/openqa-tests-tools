@@ -1,0 +1,13 @@
+{
+  "area": [
+    {
+      "xpos": 111,
+      "ypos": 257,
+      "height": 22,
+      "width": 99,
+      "type": "match"
+    }
+  ],
+  "properties": [],
+  "tags": ["grub-menu4-agama-installer-highlighted"]
+}
