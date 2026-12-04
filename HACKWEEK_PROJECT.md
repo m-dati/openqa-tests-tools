@@ -1,21 +1,21 @@
-# openQA Tests Tools Suite - Project Summary
+# openQA Tests Tools Suite for needles improvements and ML
 
-## Overview
+### Overview
 
-This project provides utility scripts to improve the workflow for managing openQA test needles.
+This project provides utilities to improve the workflow for managing openQA test needles.
 
 The tools could also assist in preparing needle data for machine learning training and facilitate discovery and analysis of needle assets.
 
 This work is a spin-off of a parent Hackweek project: [openQA needles elaboration improvements](https://hackweek.opensuse.org/26/projects/openqa-tests-improve-elaboration-of-needles).
 It has been created to point out tools elaborated during the work in the parent project, that could possibly be useful also in openQA testing activities.
 
-## Goal
+### Goal
 
 Enable efficient conversion, selection, and visualization of openQA needles pictures to support both traditional needle management and AI-driven image recognition projects.
 
 ---
 
-## Documentation and references
+### Documentation and references
 
 - **Repository**: [openqa-tests-tools](https://github.com/m-dati/openqa-tests-tools)
 
@@ -25,9 +25,11 @@ Enable efficient conversion, selection, and visualization of openQA needles pict
 
 ---
 
-## Tools
+### Tools
 
-### 1. **needle_yolo.py**
+---
+
+#### **1. `needle_yolo.py`**
 
 - Display Needle images and create YOLO Format annotation for AI treaining
 
@@ -38,14 +40,14 @@ Enable efficient conversion, selection, and visualization of openQA needles pict
 
 **Usage**
 
-```
-$ needle_yolo.py
+<pre><code>
+$ needle\_yolo.py
 usage: needle_yolo.py [-h] [--display] [--print] [--json] [--convert [CONFIG]] [images ...]
 
 Visualize one or more openQA needles and optionally create YOLO labels.
 
 positional arguments:
-  images              One or more image paths; each image needs a same-name JSON file
+  images:              One or more image paths; each image needs a same-name JSON file
 
 options:
   -h, --help          show this help message and exit
@@ -54,7 +56,7 @@ options:
   --json              Print annotation JSON contents
   --convert [CONFIG]  Create YOLO labels without displaying;
                       optionally provide CONFIG file (default: ../config/training_config.yaml)
-```
+</pre></code>
 
 **Features**:
 
@@ -65,7 +67,7 @@ options:
 
 ---
 
-### 2. **ntag.py**
+#### **2. `ntag.py`**
 
 - Select & display Needles searching by tag and filename
 
@@ -73,14 +75,14 @@ options:
 
 **Usage**:
 
-```
+<pre><code>
 $ ntag.py
 usage: ntag.py [-h] [-t | -T] [patterns ...] [-f | -F] [patterns ...]
 
 Find needle images and JSON files by tag and filename patterns.
 
 Arguments:
-  patterns              Tag regex, optionally followed by an image-filename regex
+  patterns:              Tag regex, optionally followed by an image-filename regex
 
 options:
   -h, --help            show this help message and exit
@@ -89,7 +91,7 @@ options:
   -f, --list-images     List matching PNG filenames
   -F, --display-images  Display matching images and JSON with needle_yolo.py
                         * Open the matched images in needle_yolo.py
-```
+</pre></code>
 
 **Features**:
 
@@ -101,7 +103,7 @@ options:
 
 ---
 
-## Reusability
+### Reusability
 
 These tools are designed to be _potentially useful additions to openQA tests management_
 
@@ -120,7 +122,7 @@ These tools are designed to be _potentially useful additions to openQA tests man
 
 ---
 
-## Endnotes
+### Endnotes
 
 These tools emerged from the need to efficiently prepare openQA needle data for AI-driven image recognition. They abstract away the complexity of format conversion and needle discovery, enabling generic users to participate in needle dataset preparation, like also AI agents, that could be addressed to use such tools for deeper analysis.
 
