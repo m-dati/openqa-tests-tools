@@ -42,6 +42,25 @@ $ python $A/needle_yolo.py [options] $B/image.png [more images]
 $ python $A/ntag.py -t <tag regexp> -F <filename regexp>
 ```
 
+**Tests**
+
+To run the tests in `t/` folder run:
+
+```
+cd openqa-tests-tools/
+source project/venv/bin/activate
+python -m pytest -q t
+```
+
+**Additional notes**:
+
+The .py scripts mostly run in a venv, in any console shell, unless that environment is already available in the underlying operating system. However, to be able to display the needles images, a _graphical_ environment shall be available too.
+
+I initially experienced a `Wayland` display server warning (harmless but annoying).  
+I was able to suppress it, running: `QT_QPA_PLATFORM=xcb <python script>`.
+
+The scripts have been tested on an openSUSE TW Linux computer, but likely those could be tested on other systems too, where python is available.
+
 ---
 
 ## Tools
