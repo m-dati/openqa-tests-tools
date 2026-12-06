@@ -2,10 +2,6 @@
 # needle_yolo.py
 # Description: Visualize openQA needle images and optionally create YOLO labels.
 # Author: M.Dati
-<<<<<<< HEAD
-=======
-# License: Apache License 2.0
->>>>>>> aa99723 (refact: add heaader decriptions in the scripts)
 # Version: 2026-12-05
 #
 """Description: Visualize openQA needle images and optionally create YOLO labels."""
