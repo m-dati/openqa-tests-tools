@@ -2,11 +2,15 @@
 
 ## Overview
 
-This project provides utility scripts to improve the workflow for managing openQA test needles.  
+This project provides utility scripts to improve the workflow for managing openQA test needles.
 The tools can also assist in preparing needle data for machine learning training and facilitate discovery and analysis of needle assets.
 
-This project is a spin-off of a parent Hackweek project: [openQA needles elaboration improvements](https://hackweek.opensuse.org/26/projects/openqa-tests-improve-elaboration-of-needles).  
- I has been created to point out tools elaborated during the work in the parent project, that could possibly be useful also in openQA testing activities.
+This work is a spin-off of a parent Hackweek project: [openQA needles elaboration improvements](https://hackweek.opensuse.org/26/projects/openqa-tests-improve-elaboration-of-needles).  
+It has been created to provide the package with the tools/scripts elaborated during the work in the parent project, that could be useful also in other openQA testing activities.
+
+The scripts have been programmed with the help of AI assistants, using Copilot in VisualCode for some functions and Claude Haiku for some documentation suggestions, then manually reworked and customized, for specific needs. Also the parent project n.1 have been also prepared with the help of Gemini and Claude Haiku assstants, for some parts of the planning.
+
+But, on the other side, the `needle-yolo.py` script is itself for AI support, because it can be used to prepare the yolo data elaborations of needles, for next AI learning and AI image recognition, the scope of project n.1.
 
 ### Goal
 

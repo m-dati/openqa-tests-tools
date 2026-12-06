@@ -1,4 +1,10 @@
 #!/usr/bin/env python3
+# needle_yolo.py
+# Description: Visualize openQA needle images and optionally create YOLO labels.
+# Author: M.Dati
+# Version: 2026-12-05
+#
+"""Description: Visualize openQA needle images and optionally create YOLO labels."""
 import argparse
 import json
 import sys
