@@ -1,6 +1,10 @@
 #!/usr/bin/env python3
+# ntag.py
+# Description: Find openQA needle files by tag and/or image filename.
+# Author: M.Dati
+# Version: 2026-12-05
+#
 """Find openQA needle files by tag and/or image filename."""
-
 import argparse
 import json
 import re
