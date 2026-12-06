@@ -34,7 +34,8 @@ Enable efficient conversion, selection, and visualization of openQA needles to s
 
 ```bash
 # Setup and activation
-$ cd /path/to/project
+$ cd /path/to/project/root
+$ rm -rf venv # exec this in case of any change to the environment, otherwise skip it.
 $ setup.sh
 $ source venv/bin/activate
 
