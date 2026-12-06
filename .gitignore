@@ -1,5 +1,5 @@
 # Byte-compiled / optimized files
-# __pycache__/
+__pycache__/
 *.py[cod]
 *$py.class
 
@@ -10,7 +10,7 @@ ENV/
 env/
 
 # Testing and coverage
-# .pytest_cache/
+.pytest_cache/
 .tox/
 .nox/
 .coverage
